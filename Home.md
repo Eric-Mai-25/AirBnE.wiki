@@ -2,7 +2,7 @@ Welcome to the AirBnE wiki!
 
 # AirBnE Design Documents
 
-[AirBnE Live](www.google.com)
+[AirBnE Live](https://google.com)
 
 * [Feature List](https://github.com/Eric-Mai-25/AirBnE/wiki/Feature-List)
 * [Schema](https://github.com/Eric-Mai-25/AirBnE/wiki/Schema)
