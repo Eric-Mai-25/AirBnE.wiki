@@ -44,6 +44,4 @@
 * POST /api/payments - Creates a new payment transaction.
 * PATCH /api/payments/:id - Edits a payment transaction.
 * DELETE /api/payments/:id - Removes a payment transaction.
-
-
 ```
