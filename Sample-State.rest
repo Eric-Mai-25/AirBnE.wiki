@@ -1,0 +1,100 @@
+# Sample State
+
+```
+{
+  entities: {
+    users: {
+      1: {
+        id: 1,
+        username: "user123",
+        email: "user123@example.com",
+        profile_picture: "https://example.com/user123.jpg",
+      },
+      2: {
+        id: 2,
+        username: "host456",
+        email: "host456@example.com",
+        profile_picture: "https://example.com/host456.jpg",
+      },
+      3: {
+        id: 3,
+        username: "guest789",
+        email: "guest789@example.com",
+        profile_picture: "https://example.com/guest789.jpg",
+      },
+    },
+    homes: {
+      101: {
+        id: 101,
+        hostId: 2,
+        title: "Cozy Downtown Apartment",
+        description: "Enjoy your stay in the heart...",
+        pricePerNight: 120.00,
+        location: "New York",
+        propertyType: "Apartment",
+
+      },
+      102: {
+        id: 102,
+        hostId: 2,
+        title: "Luxury Beachfront Villa",
+        description: "Stunning villa with private...",
+        pricePerNight: 450.00,
+        location: "Malibu",
+        propertyType: "Villa",
+
+      },
+      103: {
+        id: 103,
+        hostId: 3,
+        title: "Rustic Mountain Cabin",
+        description: "Escape to the serene mountains...",
+        pricePerNight: 80.00,
+        location: "Colorado",
+        propertyType: "Cabin",
+      },
+    },
+    reservations: {
+      201: {
+        id: 201,
+        guestId: 1,
+        listingId: 101,
+        checkInDate: "2023-04-15",
+        checkOutDate: "2023-04-20",
+        totalPrice: 600.00,
+        reservationStatus: "Confirmed",
+
+      },
+    },
+    reviews: {
+      50: {
+        id: 50,
+        authorId: 2,
+        listingId: 100,
+        details: "It was alright. The bath was kind of dirty",
+        rating: 3.5,
+     },
+      58: {
+        id: 80,
+        authorId: 13,
+        listingId: 45,
+        details: "It was the worst experience in my life!",
+        rating: 0,
+     }
+    }
+  },
+  ui: {
+    loading: false,
+    modal: false,
+  },
+  errors: {
+    login: [], // Array of login errors
+    listingForm: [], // Array of listing form errors
+    reservationForm: [], // Array of reservation form errors
+    // Add other error categories as needed
+  },
+  session: {
+    currentUserId: 1, // ID of the currently logged-in user (change as needed)
+  },
+}
+```
