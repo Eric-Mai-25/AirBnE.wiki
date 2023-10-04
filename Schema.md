@@ -77,7 +77,7 @@
 | Column Name   | Data Type    | Nullable | Unique | Description         |
 |---------------|--------------|----------|--------|---------------------|
 | id    | Bigint | No       | Yes    | Unique payment identifier |
-| user_id       | Bigint) | No  | No     | User ID of the payer |
+| user_id       | Bigint | No  | No     | User ID of the payer |
 | reservation_id | Bigint | No | No | Reservation ID associated with the payment |
 | payment_date  | Date         | No       | No     | Date of the payment  |
 | payment_amount | Decimal(10, 2) | No | No     | Payment amount   |
