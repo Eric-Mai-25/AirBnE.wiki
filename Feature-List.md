@@ -1,34 +1,53 @@
-## User Authentication
+AirBnE, an AirBnB clone, is an application that allows users to rent or host homes. This includes features that help facilitate the ease of renting and hosting without all the paperwork.
+
+## 1. Hosting on Render
+
+- Application is hosted and rendered.
+
+## 2. User Authentication
 
 - Users can sign up and log in.
 - Users can sign in using a demo account.
-- Certain features require users to log in (e.g., renting or hosting a home).
+- Certain features (e.g., renting or hosting a home) require users to log in.
 
-## Listings
+## 3. Homes
 
-- Users can create listings (e.g., for renting or selling items, properties, etc.).
+- Users can see homes listed on the main page
+- Users are able to see home details
+- Users can see reviews
+- Users can see the location 
+- Users can see the price of rent
 - Listings include features such as image uploads, descriptions, pricing, and availability management.
 
-## Reservations
+## 4. Reservations
 
 - Users can make reservations for listings.
-- A calendar or date picker allows users to select reservation dates.
-- Booking confirmation and notification system is in place.
+- Users are able to update their reservation
+- Users are able to see a list of their reservations
 
-## Reviews
+## 5. Reviews
 
-- Users can leave reviews and ratings for listings.
+- Users can leave reviews and ratings for homes.
+- Users can edit and delete their reviews.
 - The application displays average ratings and individual reviews for each listing.
-- There is moderation and reporting functionality for reviews.
 
-## Dashboard (Profile Page)
+## 6. Dashboard (Profile Page)
 
-- Users have access to a profile page with editable information (e.g., name, profile picture, contact info).
+- Users have access to a profile page and are able to editable information.
 - Users can manage their listings (create, edit, delete).
-- The dashboard also tracks reservation history and status, as well as review history, with the ability to respond to reviews.
+- Able to see reserved homes
 
-## Production Readme
+## 7. Production Readme
 
 - Detailed documentation is provided on how to set up and deploy the application on Render.
 - Instructions cover topics such as configuring environment variables, database settings, and other essential configurations.
 - Troubleshooting tips and best practices for running the application in a production environment are included.
+
+
+## 8. Search Homes
+
+- Users are able to search for homes
+- Search based on Location, cost, and location
+
+
+
