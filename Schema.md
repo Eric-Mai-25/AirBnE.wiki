@@ -16,7 +16,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 * has_many `reviews`
-* has_many `listing`
+* has_many `homes`
 
 ### Home Table
 
@@ -24,10 +24,10 @@
 |---------------|--------------|----------|--------|---------------------|
 | id    | Bigint  | No       | Yes    | Unique home identifier |
 | host_id       | Bigint | No  | No     | User ID of the host |
-| title         | String       | No       | No     | Listing title       |
-| description   | Text         | Yes      | No     | Listing description |
+| title         | String       | No       | No     | Home title       |
+| description   | Text         | Yes      | No     | Home description |
 | price_per_night | Decimal(10, 2) | No | No     | Nightly rental price |
-| location      | String       | No       | No     | Listing location    |
+| location      | String       | No       | No     | Home location    |
 | property_type | String       | No       | No     | Type of property    |
 | number_of_bedrooms | Integer | No  | No     | Number of bedrooms |
 | number_of_bathrooms | Integer | No  | No     | Number of bathrooms |
@@ -45,7 +45,7 @@
 |---------------|--------------|----------|--------|---------------------|
 | id | Bigint | No       | Yes    | Unique reservation identifier |
 | guest_id      | Bigint | No  | No     | User ID of the guest |
-| home_id    | Bigint | No | No     | Listing ID being reserved |
+| home_id    | Bigint | No | No     | Home ID being reserved |
 | check_in_date | Date         | No       | No     | Check-in date       |
 | check_out_date | Date        | No       | No     | Check-out date      |
 | total_price   | Decimal(10, 2) | No | No     | Total reservation cost |
@@ -54,7 +54,7 @@
 * index on home_id
 * index on guest_id
 * belongs_to `user`
-* belongs_to `listing`
+* belongs_to `home`
 
 ### Reviews Table
 
@@ -62,7 +62,7 @@
 |---------------|--------------|----------|--------|---------------------|
 | id     | Bigint | No       | Yes    | Unique review identifier |
 | user_id       | Bigint | No  | No     | User ID of the reviewer |
-| home_id    | Bigint | No | No     | Listing ID being reviewed |
+| home_id    | Bigint | No | No     | Home ID being reviewed |
 | rating        | Integer      | No       | No     | User's rating       |
 | comment       | Text         | Yes      | No     | Review comment      |
 | review_date   | Date         | No       | No     | Date of the review  |
@@ -70,7 +70,7 @@
 * index on user_id
 * index on home_id
 * belongs_to `user`
-* belongs_to `listing`
+* belongs_to `home`
 
 ### Payments Table
 
