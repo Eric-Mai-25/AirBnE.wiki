@@ -4,7 +4,7 @@
 
 | Column Name   | Data Type    | Nullable | Unique | Description         |
 |---------------|--------------|----------|--------|---------------------|
-| user_id       | Primary Key  | No       | Yes    | Unique user identifier |
+| id       | Bigint  | No       | Yes    | Unique user identifier |
 | username      | String       | No       | Yes    | User's username     |
 | email         | String       | No       | Yes    | User's email address |
 | password_digest | String       | No       | No     | Hashed password     |
@@ -22,8 +22,8 @@
 
 | Column Name   | Data Type    | Nullable | Unique | Description         |
 |---------------|--------------|----------|--------|---------------------|
-| home_id    | Primary Key  | No       | Yes    | Unique home identifier |
-| host_id       | Foreign Key (Users) | No  | No     | User ID of the host |
+| home_id    | Bigint  | No       | Yes    | Unique home identifier |
+| host_id       | Bigint | No  | No     | User ID of the host |
 | title         | String       | No       | No     | Listing title       |
 | description   | Text         | Yes      | No     | Listing description |
 | price_per_night | Decimal(10, 2) | No | No     | Nightly rental price |
@@ -43,14 +43,16 @@
 
 | Column Name   | Data Type    | Nullable | Unique | Description         |
 |---------------|--------------|----------|--------|---------------------|
-| reservation_id | Primary Key | No       | Yes    | Unique reservation identifier |
-| guest_id      | Foreign Key (Users) | No  | No     | User ID of the guest |
-| listing_id    | Foreign Key (Listings) | No | No     | Listing ID being reserved |
+| reservation_id | Bigint | No       | Yes    | Unique reservation identifier |
+| guest_id      | Bigint | No  | No     | User ID of the guest |
+| home_id    | Bigint | No | No     | Listing ID being reserved |
 | check_in_date | Date         | No       | No     | Check-in date       |
 | check_out_date | Date        | No       | No     | Check-out date      |
 | total_price   | Decimal(10, 2) | No | No     | Total reservation cost |
 | reservation_status | String  | No       | No     | Status of the reservation |
 
+* index on home_id
+* index on guest_id
 * belongs_to `user`
 * belongs_to `listing`
 
@@ -58,14 +60,15 @@
 
 | Column Name   | Data Type    | Nullable | Unique | Description         |
 |---------------|--------------|----------|--------|---------------------|
-| review_id     | Primary Key | No       | Yes    | Unique review identifier |
-| user_id       | Foreign Key (Users) | No  | No     | User ID of the reviewer |
-| listing_id    | Foreign Key (Listings) | No | No     | Listing ID being reviewed |
+| review_id     | Bigint | No       | Yes    | Unique review identifier |
+| user_id       | Bigint | No  | No     | User ID of the reviewer |
+| home_id    | Bigint | No | No     | Listing ID being reviewed |
 | rating        | Integer      | No       | No     | User's rating       |
 | comment       | Text         | Yes      | No     | Review comment      |
 | review_date   | Date         | No       | No     | Date of the review  |
 
-
+* index on user_id
+* index on home_id
 * belongs_to `user`
 * belongs_to `listing`
 
@@ -73,12 +76,14 @@
 
 | Column Name   | Data Type    | Nullable | Unique | Description         |
 |---------------|--------------|----------|--------|---------------------|
-| payment_id    | Primary Key | No       | Yes    | Unique payment identifier |
-| user_id       | Foreign Key (Users) | No  | No     | User ID of the payer |
-| reservation_id | Foreign Key (Reservations) | No | No | Reservation ID associated with the payment |
+| payment_id    | Bigint | No       | Yes    | Unique payment identifier |
+| user_id       | Bigint) | No  | No     | User ID of the payer |
+| reservation_id | Bigint | No | No | Reservation ID associated with the payment |
 | payment_date  | Date         | No       | No     | Date of the payment  |
 | payment_amount | Decimal(10, 2) | No | No     | Payment amount   |
 | payment_status | String      | No       | No     | Payment status      |
 
+* index on user_id
+* index on reservation_id
 * belongs_to `user`
 * belongs_to `reservation`
