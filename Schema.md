@@ -22,7 +22,7 @@
 
 | Column Name   | Data Type    | Nullable | Unique | Description         |
 |---------------|--------------|----------|--------|---------------------|
-| home_id    | Bigint  | No       | Yes    | Unique home identifier |
+| id    | Bigint  | No       | Yes    | Unique home identifier |
 | host_id       | Bigint | No  | No     | User ID of the host |
 | title         | String       | No       | No     | Listing title       |
 | description   | Text         | Yes      | No     | Listing description |
@@ -43,7 +43,7 @@
 
 | Column Name   | Data Type    | Nullable | Unique | Description         |
 |---------------|--------------|----------|--------|---------------------|
-| reservation_id | Bigint | No       | Yes    | Unique reservation identifier |
+| id | Bigint | No       | Yes    | Unique reservation identifier |
 | guest_id      | Bigint | No  | No     | User ID of the guest |
 | home_id    | Bigint | No | No     | Listing ID being reserved |
 | check_in_date | Date         | No       | No     | Check-in date       |
@@ -60,7 +60,7 @@
 
 | Column Name   | Data Type    | Nullable | Unique | Description         |
 |---------------|--------------|----------|--------|---------------------|
-| review_id     | Bigint | No       | Yes    | Unique review identifier |
+| id     | Bigint | No       | Yes    | Unique review identifier |
 | user_id       | Bigint | No  | No     | User ID of the reviewer |
 | home_id    | Bigint | No | No     | Listing ID being reviewed |
 | rating        | Integer      | No       | No     | User's rating       |
@@ -76,7 +76,7 @@
 
 | Column Name   | Data Type    | Nullable | Unique | Description         |
 |---------------|--------------|----------|--------|---------------------|
-| payment_id    | Bigint | No       | Yes    | Unique payment identifier |
+| id    | Bigint | No       | Yes    | Unique payment identifier |
 | user_id       | Bigint) | No  | No     | User ID of the payer |
 | reservation_id | Bigint | No | No | Reservation ID associated with the payment |
 | payment_date  | Date         | No       | No     | Date of the payment  |
