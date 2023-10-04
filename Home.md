@@ -1,6 +1,9 @@
 Welcome to the AirBnE wiki!
 
+AirBnE, an AirBnB clone, is an application that allows users to rent or host homes. This includes features that help facilitate the ease of renting and hosting without all the paperwork.
+
 # AirBnE Design Documents
+
 
 [AirBnE Live](https://google.com)
 
