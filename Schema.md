@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-### Users Table
+### users
 
 | Column Name   | Data Type    | Nullable | Unique | Description         |
 |---------------|--------------|----------|--------|---------------------|
@@ -18,7 +18,7 @@
 * has_many `reviews`
 * has_many `homes`
 
-### Home Table
+### homes
 
 | Column Name   | Data Type    | Nullable | Unique | Description         |
 |---------------|--------------|----------|--------|---------------------|
@@ -39,7 +39,7 @@
 * belongs_to `user`
 * has_many `reservations`
 
-### Reservations Table
+### reservation
 
 | Column Name   | Data Type    | Nullable | Unique | Description         |
 |---------------|--------------|----------|--------|---------------------|
@@ -56,7 +56,7 @@
 * belongs_to `user`
 * belongs_to `home`
 
-### Reviews Table
+### reviews
 
 | Column Name   | Data Type    | Nullable | Unique | Description         |
 |---------------|--------------|----------|--------|---------------------|
