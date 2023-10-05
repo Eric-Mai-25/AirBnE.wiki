@@ -15,9 +15,9 @@
 /profile - The user's profile page, displaying their information and hosted listings.
 /profile/edit - Allows users to edit their profile information.
 ```
-## Listing Details
+## Homes Details
 ```
-/listings/:id - Displays detailed information about a specific listing.
+/homes/:id - Displays detailed information about a specific listing.
 ```
 ## Reservation
 ```
