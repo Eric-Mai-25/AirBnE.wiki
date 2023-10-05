@@ -29,11 +29,6 @@
 /listings/:id/reviews - Displays reviews for a specific listing.
 /reviews/create - Allows users to create a review for a listing.
 ```
-## Payments
-```
-/payments - Displays payment history and transactions for the user.
-/payments/:id - Displays details of a specific payment transaction.
-```
 ## Error Handling
 ```
 /error - Displays error messages and information about any encountered errors.
