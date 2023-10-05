@@ -91,7 +91,6 @@
     login: [], // Array of login errors
     listingForm: [], // Array of listing form errors
     reservationForm: [], // Array of reservation form errors
-    // Add other error categories as needed
   },
   session: {
     currentUserId: 1, // ID of the currently logged-in user (change as needed)
