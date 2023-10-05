@@ -9,7 +9,7 @@
 * `/profile `
   * `Profile component`
 * `/profile/edit`
-  * `Profile Edit Form
+  * `Profile Edit Form`
 * `/homes/:id `
   * `Home show`
 * `/homes/:id/reserve `
