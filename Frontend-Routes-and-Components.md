@@ -1,5 +1,35 @@
 # Frontend Routes
 
+* `/`
+  * `Splash`
+* `/login `
+  * `SessionForm`
+* `/signup `
+  * `SessionForm`
+* `/profile `
+  * `Profile component`
+* `/profile/edit`
+  * `Profile Edit Form
+* `/homes/:id `
+  * `Home show`
+* `/homes/:id/reserve `
+  * `Reservation Form`
+* `/reservations`
+  * `Reservation index`
+* `/homes/:id/reviews`
+  * `Review index`
+* `/reviews/create`
+* `/error`
+
+
+
+
+
+
+
+
+
+
 ## Home Page
 ```
 / - The default landing page, displaying a list of available listings and a search feature.
