@@ -34,6 +34,7 @@
 | `maximum_guests` | Integer    | No       | No     | Maximum guests allowed |
 | `availability_calendar` | Text | Yes | No     | Calendar of availability |
 
+* host_id references users
 * index on `title, unique: true`
 * index on `host_id, unique: true`
 * belongs_to `user`
@@ -51,6 +52,8 @@
 | `total_price`   | Decimal(10, 2) | No | No     | Total reservation cost |
 | `reservation_status` | String  | No       | No     | Status of the reservation |
 
+* home_id references homes
+* guest_id references users
 * index on `home_id`
 * index on `guest_id`
 * belongs_to `user`
@@ -67,6 +70,8 @@
 | `comment`       | Text         | Yes      | No     | Review comment      |
 | `review_date`   | Date         | No       | No     | Date of the review  |
 
+* user_id references users
+* home_id references homes
 * index on `user_id`
 * index on `home_id`
 * belongs_to `user`
