@@ -13,13 +13,13 @@
 * POST /api/session - Logs in a user.
 * DELETE /api/session - Logs out a user.
 ```
-## Listings Routes
+## Homes Routes
 ```
-* GET /api/listings - Returns relevant listings (filtered by data/params).
-* GET /api/listings/:id - Returns a specific listing.
-* POST /api/listings - Creates a new listing.
-* PATCH /api/listings/:id - Edits a listing.
-* DELETE /api/listings/:id - Removes a listing.
+* GET /api/home - Returns relevant listings (filtered by data/params).
+* GET /api/homes/:id - Returns a specific listing.
+* POST /api/homes - Creates a new listing.
+* PATCH /api/homes/:id - Edits a listing.
+* DELETE /api/homes/:id - Removes a listing.
 ```
 ## Reservations Routes
 ```
@@ -36,12 +36,4 @@
 * POST /api/reviews - Creates a new review.
 * PATCH /api/reviews/:id - Edits a review.
 * DELETE /api/reviews/:id - Removes a review.
-```
-## Payments Routes
-```
-* GET /api/payments - Returns relevant payment transactions (filtered by data/params).
-* GET /api/payments/:id - Returns a specific payment transaction.
-* POST /api/payments - Creates a new payment transaction.
-* PATCH /api/payments/:id - Edits a payment transaction.
-* DELETE /api/payments/:id - Removes a payment transaction.
 ```
