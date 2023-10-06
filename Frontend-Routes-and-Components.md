@@ -2,6 +2,7 @@
 
 * `/`
   * `Splash`
+  * `HomeIndex`
 * `/login `
   * `SessionForm`
 * `/signup `
