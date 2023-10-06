@@ -13,7 +13,7 @@
 * `/homes/:homeId `
   * `Home show`
   * `ReviewIndex`
-  * `ReviewForm
+  * `ReviewForm`
 * `/homes/:homeId/reserve `
   * `Reservation Form`
 * `/reservations`
