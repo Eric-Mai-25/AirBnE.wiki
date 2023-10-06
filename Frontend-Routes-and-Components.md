@@ -7,26 +7,18 @@
 * `/signup `
   * `SessionForm`
 * `/profile `
-  * `Profile component`
+  * `ProfileComponent`
 * `/profile/edit`
-  * `Profile Edit Form`
-* `/homes/:id `
+  * `ProfileEditForm`
+* `/homes/:homeId `
   * `Home show`
-* `/homes/:id/reserve `
+  * `ReviewIndex`
+  * `ReviewForm
+* `/homes/:homeId/reserve `
   * `Reservation Form`
 * `/reservations`
   * `Reservation index`
-* `/homes/:id/reviews`
-  * `Review index`
-* `/reviews/create`
 * `/error`
-
-
-
-
-
-
-
 
 
 
