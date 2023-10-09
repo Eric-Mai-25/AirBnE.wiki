@@ -6,6 +6,7 @@
 |---------------|--------------|----------|--------|---------------------|
 | `id`      | Bigint  | No       | Yes    | Unique user identifier |
 | `username`      | String       | No       | Yes    | User's username     |
+| `phone_number`      | Integer | No       | Yes    | User's phonenumber  |
 | `email`        | String       | No       | Yes    | User's email address |
 | `password_digest` | String       | No       | No     | Hashed password     |
 | `session_token`   | String       | No       | Yes    | Session token |
@@ -14,6 +15,7 @@
 
 * index on `username`
 * index on `email`
+* index on `phone_number`
 * index on `session_token`
 * has_many `reviews`
 * has_many `homes`
